@@ -68,3 +68,16 @@ Upscaling...
 ```
 ![image](https://user-images.githubusercontent.com/1305564/205991382-69dfe1ae-6295-43af-af09-46b2083bd16e.png)
 
+## Using Dynamic Prompts
+
+Dynamic prompts are little pieces of code that take-in your prompt and either entirely replace it with a new one, modify it, or add potential functionality to it. They have a specific load order, they take in the prompt from the last dynamic prompt, do something with it, and send it to the next one. The randomizer itself uses many dynamic prompts which offer core functionality (expansions and lists are built-in dynamic prompts)
+
+You can select more dynamic prompts to run, one is already provided for you called `landscape` which makes a new prompt with landscape keywords and artist if configured to do so. The code below tells landscape to run before all other dynamic prompts and since it generates a prompt from scratch, it means you shouldn't try to provide one.
+
+```
+node . --dyn-prompts "landscape" --generate-images --artists "d-artist" --dict "d-keyword"
+
+Prompt: landscape, Coneflower, Scilla, Lavender, Chestnut tree, afternoon, ragho no erika
+```
+
+![1670368465176](https://user-images.githubusercontent.com/1305564/206045586-f4584732-491d-42ea-afd3-5bd7978eddae.png)
