@@ -7,3 +7,4 @@
 Endless random prompt generation
 
 * [[Quick Features Explanation]]
+* [[Usage Examples]]
