@@ -40,3 +40,17 @@ Prompt: melodramatics, backslapper, teethe, [[[extinguishable]]], [shouter], iOS
 
 Prompt: Hamiltonian, [trouble], chimpanzee, gawkily
 ```
+
+## Change default dictionaries
+
+Anything can be a list, but the program needs to select 2 lists to be designated as the default keywords list and the default artists list. by default, they are `keyword` which contains English vocabulary and `artist` which contains the standard Stable diffusion artists. Prompt generation uses these lists by default and so can you with `{keyword}` and `{artist}`
+
+But you can change these. A common thing is to use the danbooru lists instead which works well for anime images.
+
+*Please note, danbooru can often output NSFW keywords.* **The default negative prompt will mostly prevent nsfw images no matter the prompt** but please be advised when switching to the danbooru lists.
+
+```
+node . --artists "d-artist" --dict "d-keyword"
+
+Prompt: wavy hair, old man, paper, cardigan vest
+```
