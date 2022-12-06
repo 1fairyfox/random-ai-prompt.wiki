@@ -54,3 +54,17 @@ node . --artists "d-artist" --dict "d-keyword"
 
 Prompt: wavy hair, old man, paper, cardigan vest
 ```
+
+## Auto-generating images and upscaling
+
+The app can send prompts automatically to stable diffusion to have them generated into images and perhaps also upscaled
+
+```
+node . --generate-images --upscale-images
+
+Prompt: eclair, Wobegon, Windsor, hellion, Justin Gerard, Nicolas Mignard
+
+Upscaling...
+```
+![image](https://user-images.githubusercontent.com/1305564/205991382-69dfe1ae-6295-43af-af09-46b2083bd16e.png)
+
