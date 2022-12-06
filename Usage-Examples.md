@@ -81,3 +81,25 @@ Prompt: landscape, Coneflower, Scilla, Lavender, Chestnut tree, afternoon, ragho
 ```
 
 ![1670368465176](https://user-images.githubusercontent.com/1305564/206045586-f4584732-491d-42ea-afd3-5bd7978eddae.png)
+
+## Upscaling/Variations on existing images
+
+When you generate an image with this program, it saves it into the output folder. You can go into that folder and copy the filename of an mage and ask it to make upscales or variations. Images save a text file next to each image, this is used for both variations and upscales.
+
+```
+node . --file-variations 1670368465176 --image-subseed-strength 0.25
+
+Loading Settings from File ID: 1670368465176
+
+Prompt: landscape, Coneflower, Scilla, Lavender, Chestnut tree, afternoon, ragho no erika
+```
+
+```
+node . --upscale-file 1670370348430
+
+Upscaling File ID: 1670370348430
+Upscaling...
+Done!
+```
+
+![image](https://user-images.githubusercontent.com/1305564/206050133-2081a7e8-53c4-46f7-8549-84f66e149dd1.png)
