@@ -41,9 +41,9 @@ You reference expansion files with `<filename>` in the prompt
 <flower-pic>    => {flower}, {flower}, {artist}                 => Calla Lily, Daisy, Hans Hofmann
 ```
 
-### Data
+### Lists
 
-Everything in `./data` is a list, a list is a long text file with elements on new lines.
+Everything in `./lists` is a list, a list is a long text file with elements on new lines.
 One is randomly chosen when referenced.
 
 You reference lists with `{filename}`
