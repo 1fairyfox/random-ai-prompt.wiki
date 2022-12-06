@@ -75,10 +75,11 @@ Within the prompt, you have access to these special lists which aren't real list
 files.
 
 ```
-{keyword}   Picks a keyword from whatever the currently selected dictionary is
-{artist}    Picks an artist from whatever the current selected artist dictionary is
-{random}    Picks a keyword from any list file in the data directory
-{salt}      Replace with a random number in brackets
+{keyword}          Picks a keyword from whatever the currently selected dictionary is
+{artist}           Picks an artist from whatever the current selected artist dictionary is
+{random}           Picks a keyword from any non-artist list file in the data directory
+{random-artist}    Picks a keyword from any artist list file in the data directory
+{salt}             Replace with a random number in brackets
 ```
 
 ```
@@ -99,16 +100,21 @@ already have a salt to prevent duplicate salting however if you wish you can add
 multiple salts like so `{salt} {salt} etc...` and all of them will get updated
 everytime.
 
+You can optionally have the salt increment rather than be random, if so, use the
+`--prompt-salt-start <number>` command line argument.
+
 ```
---prompt-salt <true/false>			Auto-add prompt salt to the end of every prompt if not already there
+--prompt-salt <true/false>          Auto-add prompt salt to the end of every prompt if not already there
+--prompt-salt-start <number>        Start the prompt salt at a certain number and gradually increment it with each prompt            
 ```
 
 ### Auto Prompting
 
-This is mainly used only when `{prompt}` or `{prompt-random}` is used in the prompt.
+This is mainly used only when `{prompt}`, `{prompt-random}`, or `{prompt-danbooru}` is used in the prompt.
 
 `{prompt}` will randomly select keywords from the current dictionary and artist dictionary
 `{prompt-random}` will use words from all dictionaries
+`{prompt-danbooru}` will use words from the danbooru dictionaries but this may not be as random as just selecting the danbooru dictionaries and using the normal `{prompt}`
 
 In your own prompt, `{keyword}` and `{artist}` will use the current dictionary
 while `{random}` will use all dictionaries
@@ -138,7 +144,7 @@ while `{random}` will use all dictionaries
 ### List Settings
 
 ```
---list-entries-once <true/false>    Allow list entries to be guarenteed unique
+--list-entries-once <true/false>    Allow list entries to be guaranteed unique
 --reload-lists <true/false>         Don't persist list entry uniqueness across all prompts in a batch
 ```
 
@@ -156,10 +162,10 @@ while `{random}` will use all dictionaries
 
 ```
 --dyn-prompts <files>               Add in new dynamic prompt modules to the start of the chain
---all-dyn-prompts <files>           Customize the entire dyanmic prompt module chain, you will need to specify existing ones
+--all-dyn-prompts <files>           Customize the entire dynamic prompt module chain, you will need to specify existing ones
 ```
 
-### Variations and Upscales
+### Variations and Upscale
 
 ```
 --file-variations   Load generation settings of a certain file to make variations, command line arguments can override settings
