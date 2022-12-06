@@ -5,7 +5,9 @@ Most basic: Just use the defaults in settings
 
 ## Settings
 
-Change the settings here to adjust all the defaults:
+make sure you copy `default-user-settings.js` over to `user-settings.js` because this is where you will add your user settings.
+
+Use `user-settings.js` to override settings in these files:
 ```
 settings.js
 image-settings.js
@@ -25,7 +27,7 @@ node . --presets "preset1,preset2,preset3"
 ```
 Presets can be useful for having different sizes, different prompts, or different negative keywords
 
-These are loaded after settings but before comamnd line arguments
+These are loaded after settings but before command line arguments
 
 ### Expansion
 
@@ -50,7 +52,7 @@ You reference lists with `{filename}`
 {flower}            =>      Grape Hyacinth
 ```
 
-By default, lists are guarenteed to be unique entries in a single prompt and non-repeating
+By default, lists are guaranteed to be unique entries in a single prompt and non-repeating
 
 ### Dynamic Prompt
 
@@ -88,11 +90,11 @@ files.
 ### Prompt Salt
 
 Adding `{salt}` will add a random 10-digit number to your prompt in square brackets
-to add varation to the prompt. Once this number is added to the prompt, it will
+to add variation to the prompt. Once this number is added to the prompt, it will
 automatically be re-updated everytime the prompt is re-used.
 
 If you want to append a salt to the prompt automatically without using `{salt}`
-then the arguemnt `--prompt-salt` will do it. It will skip over images that
+then the argument `--prompt-salt` will do it. It will skip over images that
 already have a salt to prevent duplicate salting however if you wish you can add
 multiple salts like so `{salt} {salt} etc...` and all of them will get updated
 everytime.
