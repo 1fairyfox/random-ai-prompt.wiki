@@ -103,3 +103,13 @@ Done!
 ```
 
 ![image](https://user-images.githubusercontent.com/1305564/206050133-2081a7e8-53c4-46f7-8549-84f66e149dd1.png)
+
+## Connecting to remote WebUI's
+
+This works well for GPU clouds like Runpod or VastAI, just make sure you start them up with the API flag `--api`. If the GPU cloud doesn't give you that control, then you may not be able to connect to them. You can also connect to your friends instance should they allow it.
+
+```
+node . --webui-url http://<address>:<port>
+```
+
+You can also use `https` instead of `http` but NodeJS will refuse if the `https` certificate is self-signed which is going to be the majority of WebUI's.
