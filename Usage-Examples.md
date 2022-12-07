@@ -104,9 +104,13 @@ Done!
 
 ![image](https://user-images.githubusercontent.com/1305564/206050133-2081a7e8-53c4-46f7-8549-84f66e149dd1.png)
 
-### Upscaling images not made by this program
+### Variation Strength
 
-This is not entirely as straightforward as it seems because it requires a couple of extra steps.
+Use the command `--image-subseed-strength <0.0-1.0>` to control the variation strength
+
+### Images not made by this program
+
+You can also upscale and do variations on images made externally but this is not entirely as straightforward as it seems because it requires a couple of extra steps.
 
 1. Simply drag and drop the image into the `output` folder and give it a simple name. However:
 2. You need a text file with the same name next to it.
@@ -124,3 +128,15 @@ node . --webui-url http://<address>:<port>
 ```
 
 You can also use `https` instead of `http` but NodeJS will refuse if the `https` certificate is self-signed which is going to be the majority of WebUI's.
+
+## Control over image generation
+
+You do have access to a number of image generation options. Images above 512x512 will automatically have high-res fix enabled.
+
+```
+node . --image-sampler "Euler" --image-steps 64 --image-width 768 --image-height 512 --image-restore-faces --image-denoising 0.7 --image-cfg 12 --image-seed 1285
+
+Prompt: newton, cowcatcher, rile, Birkenstock, chaplet, James Abbott McNeill Whistler, Huang Tingjian
+```
+
+![1670384394674](https://user-images.githubusercontent.com/1305564/206084073-91dd4760-d493-4146-8788-7c4ae5a281ce.png)
