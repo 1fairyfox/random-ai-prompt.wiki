@@ -104,6 +104,17 @@ Done!
 
 ![image](https://user-images.githubusercontent.com/1305564/206050133-2081a7e8-53c4-46f7-8549-84f66e149dd1.png)
 
+### Upscaling images not made by this program
+
+This is not entirely as straightforward as it seems because it requires a couple of extra steps.
+
+1. Simply drag and drop the image into the `output` folder and give it a simple name. However:
+2. You need a text file with the same name next to it.
+
+The text file can actually be completely empty but any information you have on the image can be helpful, especially if you want variations. I recommend to use `PNG Info` in the WebUI to get information like what prompt was used, what sampler was used, etc... and throw that into the text file.
+
+When you run `--upscale-file` or `--file-variations` it will convert that text file into a standard meta file the program uses and proceed to process the request.
+
 ## Connecting to remote WebUI's
 
 This works well for GPU clouds like Runpod or VastAI, just make sure you start them up with the API flag `--api`. If the GPU cloud doesn't give you that control, then you may not be able to connect to them. You can also connect to your friends instance should they allow it.
