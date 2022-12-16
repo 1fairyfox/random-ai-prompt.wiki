@@ -1,5 +1,3 @@
-# Gallery of Dynamic Prompts
-
 A gallery of all dynamic prompts, giving 1 sample for each in anime and non-anime
 
 ## 3D Isometric Print
