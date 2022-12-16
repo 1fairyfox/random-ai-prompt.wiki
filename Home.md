@@ -8,3 +8,4 @@ Endless random prompt generation
 
 * [[Quick Features Explanation]]
 * [[Usage Examples]]
+* [[Gallery of Dynamic Prompts]]
